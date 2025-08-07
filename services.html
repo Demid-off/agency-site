@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги - TourMarket</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>TourMarket</h1>
+                    <span class="agency-text">agency</span>
+                </div>
+                <nav class="navigation">
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="tours.html">Туры</a></li>
+                        <li><a href="destinations.html">Направления</a></li>
+                        <li><a href="services.html" class="active">Услуги</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="header-contacts">
+                    <div class="phone">
+                        <i class="fas fa-phone"></i>
+                        <span>+7 (495) 123-45-67</span>
+                    </div>
+                    <button class="callback-btn">Заказать звонок</button>
+                </div>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <h1>Наши услуги</h1>
+                <p>Полный спектр туристических услуг для вашего комфорта</p>
+                <nav class="breadcrumb">
+                    <a href="index.html">Главная</a> / <span>Услуги</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="services-section">
+        <div class="container">
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>Подбор и бронирование туров</h3>
+                    <p>Индивидуальный подбор туров по вашим предпочтениям и бюджету. Работаем с ведущими туроператорами мира.</p>
+                    <ul class="service-features">
+                        <li>Консультация по направлениям</li>
+                        <li>Подбор оптимального маршрута</li>
+                        <li>Сравнение предложений</li>
+                        <li>Бронирование и оплата</li>
+                    </ul>
+                    <div class="service-price">Бесплатно</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3>Авиабилеты</h3>
+                    <p>Поиск и бронирование авиабилетов по всему миру. Лучшие цены от авиакомпаний и специальные предложения.</p>
+                    <ul class="service-features">
+                        <li>Регулярные и чартерные рейсы</li>
+                        <li>Бизнес и эконом класс</li>
+                        <li>Групповые тарифы</li>
+                        <li>Изменение и возврат билетов</li>
+                    </ul>
+                    <div class="service-price">От 15 000 ₽</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <h3>Бронирование отелей</h3>
+                    <p>Размещение в отелях любой категории по всему миру. От бюджетных хостелов до роскошных резортов.</p>
+                    <ul class="service-features">
+                        <li>Отели 1-5 звезд</li>
+                        <li>Апартаменты и виллы</li>
+                        <li>Курортные комплексы</li>
+                        <li>Раннее бронирование</li>
+                    </ul>
+                    <div class="service-price">От 2 000 ₽/ночь</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-passport"></i>
+                    </div>
+                    <h3>Визовая поддержка</h3>
+                    <p>Оформление виз в любые страны мира. Полное сопровождение документооборота и консультации.</p>
+                    <ul class="service-features">
+                        <li>Консультация по требованиям</li>
+                        <li>Подготовка документов</li>
+                        <li>Подача в консульство</li>
+                        <li>Отслеживание статуса</li>
+                    </ul>
+                    <div class="service-price">От 5 000 ₽</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Страхование</h3>
+                    <p>Туристическое страхование для безопасных путешествий. Медицинская страховка и страхование от невыезда.</p>
+                    <ul class="service-features">
+                        <li>Медицинское страхование</li>
+                        <li>Страхование багажа</li>
+                        <li>Страхование от невыезда</li>
+                        <li>Спортивное страхование</li>
+                    </ul>
+                    <div class="service-price">От 500 ₽</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Трансферы и транспорт</h3>
+                    <p>Организация трансферов и аренда транспорта в любой точке мира. Комфортные переезды для вашего удобства.</p>
+                    <ul class="service-features">
+                        <li>Трансферы аэропорт-отель</li>
+                        <li>Аренда автомобилей</li>
+                        <li>Экскурсионные автобусы</li>
+                        <li>VIP транспорт</li>
+                    </ul>
+                    <div class="service-price">От 1 500 ₽</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Экскурсии и развлечения</h3>
+                    <p>Организация экскурсий, развлечений и мероприятий. Познавательные и развлекательные программы.</p>
+                    <ul class="service-features">
+                        <li>Групповые экскурсии</li>
+                        <li>Индивидуальные туры</li>
+                        <li>Билеты на мероприятия</li>
+                        <li>Активный отдых</li>
+                    </ul>
+                    <div class="service-price">От 3 000 ₽</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Групповые туры</h3>
+                    <p>Организация корпоративных поездок, свадебных путешествий и групповых туров для любых мероприятий.</p>
+                    <ul class="service-features">
+                        <li>Корпоративные поездки</li>
+                        <li>Свадебные туры</li>
+                        <li>Школьные экскурсии</li>
+                        <li>Тимбилдинг программы</li>
+                    </ul>
+                    <div class="service-price">Индивидуально</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>VIP обслуживание</h3>
+                    <p>Эксклюзивные туры и персональный сервис высочайшего уровня. Роскошные путешествия без компромиссов.</p>
+                    <ul class="service-features">
+                        <li>Персональный менеджер</li>
+                        <li>Приоритетное обслуживание</li>
+                        <li>Эксклюзивные предложения</li>
+                        <li>Круглосуточная поддержка</li>
+                    </ul>
+                    <div class="service-price">От 100 000 ₽</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают наши услуги</h2>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h4>Профессионализм</h4>
+                    <p>15 лет опыта в туристической индустрии и команда сертифицированных специалистов</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h4>Надежность</h4>
+                    <p>Официальная регистрация, страхование ответственности и финансовые гарантии</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h4>Оперативность</h4>
+                    <p>Быстрое оформление документов и круглосуточная поддержка наших клиентов</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h4>Выгодные цены</h4>
+                    <p>Прямые договоры с поставщиками услуг и специальные тарифы для наших клиентов</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section class="process-section">
+        <div class="container">
+            <h2 class="section-title">Как мы работаем</h2>
+            <div class="process-steps">
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h4>Консультация</h4>
+                        <p>Обсуждаем ваши пожелания, бюджет и предпочтения по отдыху</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h4>Подбор вариантов</h4>
+                        <p>Предлагаем несколько подходящих вариантов туров и услуг</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h4>Бронирование</h4>
+                        <p>Оформляем выбранный тур и все необходимые документы</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h4>Поддержка</h4>
+                        <p>Сопровождаем вас на всех этапах путешествия</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>TourMarket</h3>
+                        <span class="agency-text">agency</span>
+                    </div>
+                    <p>Ваш надежный партнер в мире путешествий. Создаем незабываемые моменты уже 15 лет.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-vkontakte"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="tours.html">Туры</a></li>
+                        <li><a href="destinations.html">Направления</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Популярные направления</h4>
+                    <ul>
+                        <li><a href="#">Турция</a></li>
+                        <li><a href="#">Египет</a></li>
+                        <li><a href="#">Таиланд</a></li>
+                        <li><a href="#">ОАЭ</a></li>
+                        <li><a href="#">Греция</a></li>
+                        <li><a href="#">Мальдивы</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                        <p><i class="fas fa-envelope"></i> info@tourmarket.ru</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Примерная, д. 123</p>
+                        <p><i class="fas fa-clock"></i> Пн-Пт: 9:00-20:00, Сб-Вс: 10:00-18:00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TourMarket Agency. Все права защищены.</p>
+                <div class="footer-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Пользовательское соглашение</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Additional CSS for Services page -->
+    <style>
+        .page-header {
+            background: linear-gradient(135deg, rgba(52, 152, 219, 0.9), rgba(231, 76, 60, 0.9)),
+                        url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') center/cover;
+            padding: 150px 0 100px;
+            color: white;
+            text-align: center;
+        }
+
+        .page-header-content h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .breadcrumb {
+            margin-top: 2rem;
+            opacity: 0.8;
+        }
+
+        .breadcrumb a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .services-section {
+            padding: 5rem 0;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(135deg, #3498db, #e74c3c);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 1.5rem;
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+        }
+
+        .service-card h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .service-card p {
+            color: #7f8c8d;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .service-features {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .service-features li {
+            padding: 0.5rem 0;
+            color: #7f8c8d;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .service-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .service-price {
+            text-align: center;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #e74c3c;
+            padding: 1rem;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+
+        .why-choose {
+            padding: 5rem 0;
+            background: #f8f9fa;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .benefit-item {
+            text-align: center;
+            padding: 2rem;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .benefit-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 1.5rem;
+            background: linear-gradient(135deg, #27ae60, #2ecc71);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+        }
+
+        .benefit-item h4 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .benefit-item p {
+            color: #7f8c8d;
+            line-height: 1.6;
+        }
+
+        .process-section {
+            padding: 5rem 0;
+        }
+
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .step-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            padding: 2rem;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .step-content h4 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+
+        .step-content p {
+            color: #7f8c8d;
+            line-height: 1.6;
+        }
+
+        .navigation a.active {
+            color: #3498db;
+        }
+
+        @media (max-width: 768px) {
+            .page-header-content h1 {
+                font-size: 2rem;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .step-item {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+
+    <!-- Scripts -->
+    <script src="scripts/main.js"></script>
+</body>
+</html>

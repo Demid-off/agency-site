@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Туры - TourMarket</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>TourMarket</h1>
+                    <span class="agency-text">agency</span>
+                </div>
+                <nav class="navigation">
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="tours.html" class="active">Туры</a></li>
+                        <li><a href="destinations.html">Направления</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="header-contacts">
+                    <div class="phone">
+                        <i class="fas fa-phone"></i>
+                        <span>+7 (495) 123-45-67</span>
+                    </div>
+                    <button class="callback-btn">Заказать звонок</button>
+                </div>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <h1>Наши туры</h1>
+                <p>Выберите идеальное путешествие для себя</p>
+                <nav class="breadcrumb">
+                    <a href="index.html">Главная</a> / <span>Туры</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Search Widget -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-widget">
+                <div class="widget-header">
+                    <h3>Поиск туров</h3>
+                    <p class="widget-notice">
+                        <i class="fas fa-info-circle"></i>
+                        Здесь будет размещена форма поиска туров от стороннего разработчика
+                    </p>
+                </div>
+                <div class="search-form-placeholder">
+                    <div class="placeholder-content">
+                        <i class="fas fa-search"></i>
+                        <p>Расширенная форма поиска туров</p>
+                        <p class="placeholder-description">
+                            Интеграция с внешним сервисом для поиска и бронирования туров
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tours Grid -->
+    <section class="tours-section">
+        <div class="container">
+            <div class="tours-filter">
+                <h3>Популярные направления</h3>
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-filter="all">Все туры</button>
+                    <button class="filter-tab" data-filter="beach">Пляжный отдых</button>
+                    <button class="filter-tab" data-filter="excursion">Экскурсионные</button>
+                    <button class="filter-tab" data-filter="ski">Горнолыжные</button>
+                    <button class="filter-tab" data-filter="exotic">Экзотические</button>
+                </div>
+            </div>
+
+            <div class="tours-grid">
+                <!-- Turkey Tours -->
+                <div class="tour-card" data-category="beach">
+                    <div class="tour-image">
+                        <img src="https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Турция">
+                        <div class="tour-badge hot">Хит продаж</div>
+                        <div class="tour-price">от 35,000 ₽</div>
+                    </div>
+                    <div class="tour-content">
+                        <h3>Турция, Анталия</h3>
+                        <p class="tour-subtitle">Отель Crystal Sunrise Queen 5*</p>
+                        <div class="tour-details">
+                            <span><i class="fas fa-calendar"></i> 7 ночей</span>
+                            <span><i class="fas fa-utensils"></i> Все включено</span>
+                            <span><i class="fas fa-plane"></i> Перелет включен</span>
+                        </div>
+                        <p class="tour-description">Прекрасный отдых на берегу Средиземного моря с отличным сервисом и развлечениями для всей семьи.</p>
+                        <div class="tour-footer">
+                            <div class="tour-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8 (234 отзыва)</span>
+                            </div>
+                            <button class="btn-primary">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Egypt Tours -->
+                <div class="tour-card" data-category="beach">
+                    <div class="tour-image">
+                        <img src="https://images.unsplash.com/photo-1539650116574-75c0c6d7d720?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Египет">
+                        <div class="tour-badge discount">-25%</div>
+                        <div class="tour-price">от 45,000 ₽</div>
+                    </div>
+                    <div class="tour-content">
+                        <h3>Египет, Хургада</h3>
+                        <p class="tour-subtitle">Отель Royal Lagoons Resort 5*</p>
+                        <div class="tour-details">
+                            <span><i class="fas fa-calendar"></i> 10 ночей</span>
+                            <span><i class="fas fa-utensils"></i> Все включено</span>
+                            <span><i class="fas fa-plane"></i> Перелет включен</span>
+                        </div>
+                        <p class="tour-description">Незабываемый отдых в Египте с посещением пирамид, дайвингом в Красном море и роскошным отелем.</p>
+                        <div class="tour-footer">
+                            <div class="tour-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.7 (189 отзывов)</span>
+                            </div>
+                            <button class="btn-primary">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thailand Tours -->
+                <div class="tour-card" data-category="exotic">
+                    <div class="tour-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Таиланд">
+                        <div class="tour-badge new">Новинка</div>
+                        <div class="tour-price">от 65,000 ₽</div>
+                    </div>
+                    <div class="tour-content">
+                        <h3>Таиланд, Пхукет</h3>
+                        <p class="tour-subtitle">Отель Kata Beach Resort 4*</p>
+                        <div class="tour-details">
+                            <span><i class="fas fa-calendar"></i> 11 ночей</span>
+                            <span><i class="fas fa-utensils"></i> Завтраки</span>
+                            <span><i class="fas fa-plane"></i> Перелет включен</span>
+                        </div>
+                        <p class="tour-description">Экзотический отдых в Таиланде с посещением островов, тайскими СПА-процедурами и невероятной кухней.</p>
+                        <div class="tour-footer">
+                            <div class="tour-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9 (312 отзывов)</span>
+                            </div>
+                            <button class="btn-primary">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- UAE Tours -->
+                <div class="tour-card" data-category="beach">
+                    <div class="tour-image">
+                        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="ОАЭ">
+                        <div class="tour-badge luxury">Люкс</div>
+                        <div class="tour-price">от 85,000 ₽</div>
+                    </div>
+                    <div class="tour-content">
+                        <h3>ОАЭ, Дубай</h3>
+                        <p class="tour-subtitle">Отель Atlantis The Palm 5*</p>
+                        <div class="tour-details">
+                            <span><i class="fas fa-calendar"></i> 5 ночей</span>
+                            <span><i class="fas fa-utensils"></i> Завтраки</span>
+                            <span><i class="fas fa-plane"></i> Перелет включен</span>
+                        </div>
+                        <p class="tour-description">Роскошный отдых в Дубае с посещением небоскребов, шопингом и незабываемыми развлечениями.</p>
+                        <div class="tour-footer">
+                            <div class="tour-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9 (445 отзывов)</span>
+                            </div>
+                            <button class="btn-primary">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Greece Tours -->
+                <div class="tour-card" data-category="excursion">
+                    <div class="tour-image">
+                        <img src="https://images.unsplash.com/photo-1555993539-1732b0258cea?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Греция">
+                        <div class="tour-price">от 50,000 ₽</div>
+                    </div>
+                    <div class="tour-content">
+                        <h3>Греция, Крит</h3>
+                        <p class="tour-subtitle">Отель Creta Maris Beach Resort 5*</p>
+                        <div class="tour-details">
+                            <span><i class="fas fa-calendar"></i> 8 ночей</span>
+                            <span><i class="fas fa-utensils"></i> Полупансион</span>
+                            <span><i class="fas fa-plane"></i> Перелет включен</span>
+                        </div>
+                        <p class="tour-description">Путешествие по древней Греции с посещением археологических памятников и отдыхом на прекрасных пляжах.</p>
+                        <div class="tour-footer">
+                            <div class="tour-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.6 (178 отзывов)</span>
+                            </div>
+                            <button class="btn-primary">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Maldives Tours -->
+                <div class="tour-card" data-category="exotic">
+                    <div class="tour-image">
+                        <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Мальдивы">
+                        <div class="tour-badge luxury">VIP</div>
+                        <div class="tour-price">от 180,000 ₽</div>
+                    </div>
+                    <div class="tour-content">
+                        <h3>Мальдивы</h3>
+                        <p class="tour-subtitle">Отель Conrad Maldives Rangali Island 5*</p>
+                        <div class="tour-details">
+                            <span><i class="fas fa-calendar"></i> 7 ночей</span>
+                            <span><i class="fas fa-utensils"></i> Все включено</span>
+                            <span><i class="fas fa-plane"></i> Перелет включен</span>
+                        </div>
+                        <p class="tour-description">Эксклюзивный отдых на Мальдивах в водных виллах с панорамным видом на океан.</p>
+                        <div class="tour-footer">
+                            <div class="tour-rating">
+                                <i class="fas fa-star"></i>
+                                <span>5.0 (89 отзывов)</span>
+                            </div>
+                            <button class="btn-primary">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="load-more">
+                <button class="btn-outline">Показать еще туры</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>TourMarket</h3>
+                        <span class="agency-text">agency</span>
+                    </div>
+                    <p>Ваш надежный партнер в мире путешествий. Создаем незабываемые моменты уже 15 лет.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-vkontakte"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="tours.html">Туры</a></li>
+                        <li><a href="destinations.html">Направления</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Популярные направления</h4>
+                    <ul>
+                        <li><a href="#">Турция</a></li>
+                        <li><a href="#">Египет</a></li>
+                        <li><a href="#">Таиланд</a></li>
+                        <li><a href="#">ОАЭ</a></li>
+                        <li><a href="#">Греция</a></li>
+                        <li><a href="#">Мальдивы</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                        <p><i class="fas fa-envelope"></i> info@tourmarket.ru</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Примерная, д. 123</p>
+                        <p><i class="fas fa-clock"></i> Пн-Пт: 9:00-20:00, Сб-Вс: 10:00-18:00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TourMarket Agency. Все права защищены.</p>
+                <div class="footer-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Пользовательское соглашение</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Additional CSS for Tours page -->
+    <style>
+        .page-header {
+            background: linear-gradient(135deg, rgba(52, 152, 219, 0.9), rgba(231, 76, 60, 0.9)),
+                        url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') center/cover;
+            padding: 150px 0 100px;
+            color: white;
+            text-align: center;
+        }
+
+        .page-header-content h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .breadcrumb {
+            margin-top: 2rem;
+            opacity: 0.8;
+        }
+
+        .breadcrumb a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .search-section {
+            padding: 3rem 0;
+            background: #f8f9fa;
+        }
+
+        .search-widget {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .widget-header h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .widget-notice {
+            color: #7f8c8d;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .widget-notice i {
+            color: #3498db;
+        }
+
+        .search-form-placeholder {
+            background: #f8f9fa;
+            border: 2px dashed #bdc3c7;
+            border-radius: 10px;
+            padding: 3rem;
+            text-align: center;
+            color: #7f8c8d;
+        }
+
+        .placeholder-content i {
+            font-size: 3rem;
+            color: #bdc3c7;
+            margin-bottom: 1rem;
+        }
+
+        .placeholder-content p {
+            margin-bottom: 0.5rem;
+        }
+
+        .placeholder-description {
+            font-size: 0.9rem;
+            color: #95a5a6;
+        }
+
+        .tours-section {
+            padding: 5rem 0;
+        }
+
+        .tours-filter {
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+
+        .tours-filter h3 {
+            color: #2c3e50;
+            margin-bottom: 2rem;
+        }
+
+        .filter-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-tab {
+            padding: 0.8rem 1.5rem;
+            border: 2px solid #e0e0e0;
+            background: white;
+            color: #7f8c8d;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .filter-tab:hover,
+        .filter-tab.active {
+            border-color: #3498db;
+            background: #3498db;
+            color: white;
+        }
+
+        .tours-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .tour-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            display: none;
+        }
+
+        .tour-card.show {
+            display: block;
+        }
+
+        .tour-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .tour-image {
+            position: relative;
+            height: 220px;
+            overflow: hidden;
+        }
+
+        .tour-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .tour-card:hover .tour-image img {
+            transform: scale(1.05);
+        }
+
+        .tour-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            padding: 0.4rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .tour-badge.hot {
+            background: #e74c3c;
+            color: white;
+        }
+
+        .tour-badge.discount {
+            background: #f39c12;
+            color: white;
+        }
+
+        .tour-badge.new {
+            background: #27ae60;
+            color: white;
+        }
+
+        .tour-badge.luxury {
+            background: #9b59b6;
+            color: white;
+        }
+
+        .tour-price {
+            position: absolute;
+            bottom: 15px;
+            right: 15px;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+
+        .tour-content {
+            padding: 1.5rem;
+        }
+
+        .tour-content h3 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+
+        .tour-subtitle {
+            color: #3498db;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            font-weight: 500;
+        }
+
+        .tour-details {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .tour-details span {
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+            font-size: 0.8rem;
+            color: #7f8c8d;
+        }
+
+        .tour-details i {
+            color: #3498db;
+        }
+
+        .tour-description {
+            color: #7f8c8d;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+        }
+
+        .tour-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .tour-rating {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.9rem;
+            color: #7f8c8d;
+        }
+
+        .tour-rating i {
+            color: #f39c12;
+        }
+
+        .load-more {
+            text-align: center;
+        }
+
+        .navigation a.active {
+            color: #3498db;
+        }
+
+        @media (max-width: 768px) {
+            .page-header-content h1 {
+                font-size: 2rem;
+            }
+
+            .tours-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .filter-tabs {
+                gap: 0.5rem;
+            }
+
+            .filter-tab {
+                padding: 0.6rem 1rem;
+                font-size: 0.9rem;
+            }
+
+            .tour-details {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+        }
+    </style>
+
+    <!-- Scripts -->
+    <script src="scripts/main.js"></script>
+    <script>
+        // Filter functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterTabs = document.querySelectorAll('.filter-tab');
+            const tourCards = document.querySelectorAll('.tour-card');
+
+            // Show all tours initially
+            tourCards.forEach(card => card.classList.add('show'));
+
+            filterTabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    const filter = this.getAttribute('data-filter');
+
+                    // Update active tab
+                    filterTabs.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+
+                    // Filter tours
+                    tourCards.forEach(card => {
+                        if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                            card.classList.add('show');
+                        } else {
+                            card.classList.remove('show');
+                        }
+                    });
+                });
+            });
+
+            // Load more functionality
+            document.querySelector('.load-more button').addEventListener('click', function() {
+                // Simulate loading more tours
+                this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Загружаем...';
+                
+                setTimeout(() => {
+                    this.innerHTML = 'Показать еще туры';
+                    if (typeof showNotification === 'function') {
+                        showNotification('Все доступные туры уже загружены.', 'info');
+                    }
+                }, 1500);
+            });
+        });
+    </script>
+</body>
+</html>

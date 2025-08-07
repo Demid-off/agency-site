@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Направления - TourMarket</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>TourMarket</h1>
+                    <span class="agency-text">agency</span>
+                </div>
+                <nav class="navigation">
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="tours.html">Туры</a></li>
+                        <li><a href="destinations.html" class="active">Направления</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="header-contacts">
+                    <div class="phone">
+                        <i class="fas fa-phone"></i>
+                        <span>+7 (495) 123-45-67</span>
+                    </div>
+                    <button class="callback-btn">Заказать звонок</button>
+                </div>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <h1>Популярные направления</h1>
+                <p>Откройте для себя лучшие места для путешествий</p>
+                <nav class="breadcrumb">
+                    <a href="index.html">Главная</a> / <span>Направления</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Filter -->
+    <section class="destinations-filter">
+        <div class="container">
+            <div class="filter-container">
+                <h3>Выберите регион</h3>
+                <div class="region-tabs">
+                    <button class="region-tab active" data-region="all">Все направления</button>
+                    <button class="region-tab" data-region="europe">Европа</button>
+                    <button class="region-tab" data-region="asia">Азия</button>
+                    <button class="region-tab" data-region="africa">Африка</button>
+                    <button class="region-tab" data-region="america">Америка</button>
+                    <button class="region-tab" data-region="oceania">Океания</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Grid -->
+    <section class="destinations-section">
+        <div class="container">
+            <div class="destinations-grid">
+                <!-- Turkey -->
+                <div class="destination-item" data-region="asia">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Турция">
+                        <div class="destination-overlay">
+                            <div class="destination-content">
+                                <h3>Турция</h3>
+                                <p class="destination-subtitle">Анталия • Стамбул • Каппадокия</p>
+                                <div class="destination-features">
+                                    <span><i class="fas fa-sun"></i> Пляжный отдых</span>
+                                    <span><i class="fas fa-landmark"></i> Экскурсии</span>
+                                    <span><i class="fas fa-utensils"></i> Отличная кухня</span>
+                                </div>
+                                <div class="destination-price">от 35 000 ₽</div>
+                                <button class="btn-secondary">Выбрать тур</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-info">
+                        <h4>Турция</h4>
+                        <p>Удивительная страна на стыке Европы и Азии с богатой историей, прекрасными пляжами и гостеприимным народом.</p>
+                        <div class="destination-stats">
+                            <div class="stat">
+                                <i class="fas fa-thermometer-half"></i>
+                                <span>+25°C</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>4 часа полета</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-passport"></i>
+                                <span>Без визы</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Egypt -->
+                <div class="destination-item" data-region="africa">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1539650116574-75c0c6d7d720?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Египет">
+                        <div class="destination-overlay">
+                            <div class="destination-content">
+                                <h3>Египет</h3>
+                                <p class="destination-subtitle">Хургада • Шарм-эль-Шейх • Каир</p>
+                                <div class="destination-features">
+                                    <span><i class="fas fa-water"></i> Дайвинг</span>
+                                    <span><i class="fas fa-mountain"></i> Пирамиды</span>
+                                    <span><i class="fas fa-sun"></i> Круглый год</span>
+                                </div>
+                                <div class="destination-price">от 45 000 ₽</div>
+                                <button class="btn-secondary">Выбрать тур</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-info">
+                        <h4>Египет</h4>
+                        <p>Земля фараонов с древними пирамидами, красивейшими коралловыми рифами Красного моря и круглогодичным солнцем.</p>
+                        <div class="destination-stats">
+                            <div class="stat">
+                                <i class="fas fa-thermometer-half"></i>
+                                <span>+28°C</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>5 часов полета</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-passport"></i>
+                                <span>Виза по прилету</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thailand -->
+                <div class="destination-item" data-region="asia">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Таиланд">
+                        <div class="destination-overlay">
+                            <div class="destination-content">
+                                <h3>Таиланд</h3>
+                                <p class="destination-subtitle">Пхукет • Паттайя • Бангкок</p>
+                                <div class="destination-features">
+                                    <span><i class="fas fa-island-tropical"></i> Острова</span>
+                                    <span><i class="fas fa-spa"></i> СПА</span>
+                                    <span><i class="fas fa-pepper-hot"></i> Экзотика</span>
+                                </div>
+                                <div class="destination-price">от 65 000 ₽</div>
+                                <button class="btn-secondary">Выбрать тур</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-info">
+                        <h4>Таиланд</h4>
+                        <p>Страна улыбок с тропическими пляжами, древними храмами, экзотической кухней и традиционными СПА-процедурами.</p>
+                        <div class="destination-stats">
+                            <div class="stat">
+                                <i class="fas fa-thermometer-half"></i>
+                                <span>+30°C</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>9 часов полета</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-passport"></i>
+                                <span>Без визы до 30 дней</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- UAE -->
+                <div class="destination-item" data-region="asia">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="ОАЭ">
+                        <div class="destination-overlay">
+                            <div class="destination-content">
+                                <h3>ОАЭ</h3>
+                                <p class="destination-subtitle">Дубай • Абу-Даби • Шарджа</p>
+                                <div class="destination-features">
+                                    <span><i class="fas fa-shopping-bag"></i> Шопинг</span>
+                                    <span><i class="fas fa-building"></i> Небоскребы</span>
+                                    <span><i class="fas fa-crown"></i> Роскошь</span>
+                                </div>
+                                <div class="destination-price">от 85 000 ₽</div>
+                                <button class="btn-secondary">Выбрать тур</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-info">
+                        <h4>ОАЭ</h4>
+                        <p>Футуристические города в пустыне с роскошными отелями, грандиозным шопингом и удивительной архитектурой.</p>
+                        <div class="destination-stats">
+                            <div class="stat">
+                                <i class="fas fa-thermometer-half"></i>
+                                <span>+32°C</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>5 часов полета</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-passport"></i>
+                                <span>Без визы до 90 дней</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Greece -->
+                <div class="destination-item" data-region="europe">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1555993539-1732b0258cea?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Греция">
+                        <div class="destination-overlay">
+                            <div class="destination-content">
+                                <h3>Греция</h3>
+                                <p class="destination-subtitle">Крит • Родос • Санторини</p>
+                                <div class="destination-features">
+                                    <span><i class="fas fa-university"></i> История</span>
+                                    <span><i class="fas fa-water"></i> Острова</span>
+                                    <span><i class="fas fa-wine-glass"></i> Культура</span>
+                                </div>
+                                <div class="destination-price">от 50 000 ₽</div>
+                                <button class="btn-secondary">Выбрать тур</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-info">
+                        <h4>Греция</h4>
+                        <p>Колыбель европейской цивилизации с древними памятниками, живописными островами и средиземноморской атмосферой.</p>
+                        <div class="destination-stats">
+                            <div class="stat">
+                                <i class="fas fa-thermometer-half"></i>
+                                <span>+26°C</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>3 часа полета</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-passport"></i>
+                                <span>Шенгенская виза</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Maldives -->
+                <div class="destination-item" data-region="asia">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Мальдивы">
+                        <div class="destination-overlay">
+                            <div class="destination-content">
+                                <h3>Мальдивы</h3>
+                                <p class="destination-subtitle">Мале • Ари • Баа</p>
+                                <div class="destination-features">
+                                    <span><i class="fas fa-home"></i> Водные виллы</span>
+                                    <span><i class="fas fa-fish"></i> Дайвинг</span>
+                                    <span><i class="fas fa-heart"></i> Медовый месяц</span>
+                                </div>
+                                <div class="destination-price">от 180 000 ₽</div>
+                                <button class="btn-secondary">Выбрать тур</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-info">
+                        <h4>Мальдивы</h4>
+                        <p>Райский архипелаг в Индийском океане с кристально чистой водой, коралловыми рифами и роскошными курортами.</p>
+                        <div class="destination-stats">
+                            <div class="stat">
+                                <i class="fas fa-thermometer-half"></i>
+                                <span>+29°C</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>8 часов полета</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-passport"></i>
+                                <span>Без визы до 30 дней</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Spain -->
+                <div class="destination-item" data-region="europe">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Испания">
+                        <div class="destination-overlay">
+                            <div class="destination-content">
+                                <h3>Испания</h3>
+                                <p class="destination-subtitle">Барселона • Мадрид • Севилья</p>
+                                <div class="destination-features">
+                                    <span><i class="fas fa-palette"></i> Искусство</span>
+                                    <span><i class="fas fa-music"></i> Фламенко</span>
+                                    <span><i class="fas fa-utensils"></i> Гастрономия</span>
+                                </div>
+                                <div class="destination-price">от 70 000 ₽</div>
+                                <button class="btn-secondary">Выбрать тур</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-info">
+                        <h4>Испания</h4>
+                        <p>Страна страстного фламенко, великих художников, изысканной кухни и удивительной архитектуры Гауди.</p>
+                        <div class="destination-stats">
+                            <div class="stat">
+                                <i class="fas fa-thermometer-half"></i>
+                                <span>+24°C</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>6 часов полета</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-passport"></i>
+                                <span>Шенгенская виза</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- USA -->
+                <div class="destination-item" data-region="america">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="США">
+                        <div class="destination-overlay">
+                            <div class="destination-content">
+                                <h3>США</h3>
+                                <p class="destination-subtitle">Нью-Йорк • Лос-Анджелес • Майами</p>
+                                <div class="destination-features">
+                                    <span><i class="fas fa-city"></i> Мегаполисы</span>
+                                    <span><i class="fas fa-camera"></i> Достопримечательности</span>
+                                    <span><i class="fas fa-shopping-cart"></i> Шопинг</span>
+                                </div>
+                                <div class="destination-price">от 120 000 ₽</div>
+                                <button class="btn-secondary">Выбрать тур</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-info">
+                        <h4>США</h4>
+                        <p>Страна безграничных возможностей с космополитичными городами, национальными парками и легендарными достопримечательностями.</p>
+                        <div class="destination-stats">
+                            <div class="stat">
+                                <i class="fas fa-thermometer-half"></i>
+                                <span>+22°C</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>11 часов полета</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-passport"></i>
+                                <span>Виза США</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Tips -->
+    <section class="travel-tips">
+        <div class="container">
+            <h2 class="section-title">Полезные советы путешественникам</h2>
+            <div class="tips-grid">
+                <div class="tip-item">
+                    <div class="tip-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h4>Планируйте заранее</h4>
+                    <p>Бронируйте туры за 2-3 месяца для получения лучших цен и выбора отелей</p>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-icon">
+                        <i class="fas fa-suitcase-rolling"></i>
+                    </div>
+                    <h4>Правильная упаковка</h4>
+                    <p>Изучите правила авиакомпаний и климат направления перед сборами</p>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-icon">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <h4>Страхование обязательно</h4>
+                    <p>Не экономьте на страховке - она может спасти ваш отпуск и бюджет</p>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h4>Мобильная связь</h4>
+                    <p>Заранее позаботьтесь о роуминге или местной SIM-карте</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>TourMarket</h3>
+                        <span class="agency-text">agency</span>
+                    </div>
+                    <p>Ваш надежный партнер в мире путешествий. Создаем незабываемые моменты уже 15 лет.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-vkontakte"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="tours.html">Туры</a></li>
+                        <li><a href="destinations.html">Направления</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Популярные направления</h4>
+                    <ul>
+                        <li><a href="#">Турция</a></li>
+                        <li><a href="#">Египет</a></li>
+                        <li><a href="#">Таиланд</a></li>
+                        <li><a href="#">ОАЭ</a></li>
+                        <li><a href="#">Греция</a></li>
+                        <li><a href="#">Мальдивы</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                        <p><i class="fas fa-envelope"></i> info@tourmarket.ru</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Примерная, д. 123</p>
+                        <p><i class="fas fa-clock"></i> Пн-Пт: 9:00-20:00, Сб-Вс: 10:00-18:00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TourMarket Agency. Все права защищены.</p>
+                <div class="footer-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Пользовательское соглашение</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Additional CSS for Destinations page -->
+    <style>
+        .page-header {
+            background: linear-gradient(135deg, rgba(52, 152, 219, 0.9), rgba(231, 76, 60, 0.9)),
+                        url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') center/cover;
+            padding: 150px 0 100px;
+            color: white;
+            text-align: center;
+        }
+
+        .page-header-content h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .breadcrumb {
+            margin-top: 2rem;
+            opacity: 0.8;
+        }
+
+        .breadcrumb a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .destinations-filter {
+            padding: 3rem 0;
+            background: #f8f9fa;
+        }
+
+        .filter-container {
+            text-align: center;
+        }
+
+        .filter-container h3 {
+            color: #2c3e50;
+            margin-bottom: 2rem;
+        }
+
+        .region-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .region-tab {
+            padding: 0.8rem 1.5rem;
+            border: 2px solid #e0e0e0;
+            background: white;
+            color: #7f8c8d;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .region-tab:hover,
+        .region-tab.active {
+            border-color: #3498db;
+            background: #3498db;
+            color: white;
+        }
+
+        .destinations-section {
+            padding: 5rem 0;
+        }
+
+        .destinations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 3rem;
+        }
+
+        .destination-item {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            display: none;
+        }
+
+        .destination-item.show {
+            display: block;
+        }
+
+        .destination-item:hover {
+            transform: translateY(-10px);
+        }
+
+        .destination-image {
+            position: relative;
+            height: 300px;
+            overflow: hidden;
+        }
+
+        .destination-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .destination-item:hover .destination-image img {
+            transform: scale(1.05);
+        }
+
+        .destination-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.9));
+            display: flex;
+            align-items: flex-end;
+            padding: 2rem;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .destination-item:hover .destination-overlay {
+            opacity: 1;
+        }
+
+        .destination-content {
+            color: white;
+            width: 100%;
+        }
+
+        .destination-content h3 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .destination-subtitle {
+            opacity: 0.8;
+            margin-bottom: 1rem;
+        }
+
+        .destination-features {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .destination-features span {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .destination-features i {
+            margin-right: 0.3rem;
+        }
+
+        .destination-price {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #f39c12;
+            margin-bottom: 1rem;
+        }
+
+        .destination-info {
+            padding: 2rem;
+        }
+
+        .destination-info h4 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .destination-info p {
+            color: #7f8c8d;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .destination-stats {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .stat {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+
+        .stat i {
+            color: #3498db;
+            font-size: 1rem;
+        }
+
+        .travel-tips {
+            padding: 5rem 0;
+            background: #f8f9fa;
+        }
+
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .tip-item {
+            text-align: center;
+            padding: 2rem;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .tip-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 1.5rem;
+            background: linear-gradient(135deg, #f39c12, #e67e22);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+        }
+
+        .tip-item h4 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .tip-item p {
+            color: #7f8c8d;
+            line-height: 1.6;
+        }
+
+        .navigation a.active {
+            color: #3498db;
+        }
+
+        @media (max-width: 768px) {
+            .page-header-content h1 {
+                font-size: 2rem;
+            }
+
+            .destinations-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .region-tabs {
+                gap: 0.5rem;
+            }
+
+            .region-tab {
+                padding: 0.6rem 1rem;
+                font-size: 0.9rem;
+            }
+
+            .destination-features {
+                gap: 0.5rem;
+            }
+
+            .destination-stats {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+    </style>
+
+    <!-- Scripts -->
+    <script src="scripts/main.js"></script>
+    <script>
+        // Region filter functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const regionTabs = document.querySelectorAll('.region-tab');
+            const destinationItems = document.querySelectorAll('.destination-item');
+
+            // Show all destinations initially
+            destinationItems.forEach(item => item.classList.add('show'));
+
+            regionTabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    const region = this.getAttribute('data-region');
+
+                    // Update active tab
+                    regionTabs.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+
+                    // Filter destinations
+                    destinationItems.forEach(item => {
+                        if (region === 'all' || item.getAttribute('data-region') === region) {
+                            item.classList.add('show');
+                        } else {
+                            item.classList.remove('show');
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
